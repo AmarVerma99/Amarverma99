@@ -18,7 +18,7 @@
       <img src="https://img.shields.io/badge/Resume-1--Page_Resume_(LaTeX)-EA580C?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" />
     </a>
     <a href="https://github.com/AmarVerma99/Amar_portfolio/tree/main/certificates" target="_blank">
-      <img src="https://img.shields.io/badge/Certificates-6_Verified_PDFs-10B981?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Certificates" />
+      <img src="https://img.shields.io/badge/Certificates-7_Verified_PDFs-10B981?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Certificates" />
     </a>
     <a href="https://github.com/AmarVerma99/Amar_portfolio/blob/main/certificates/ai-red-team-assessment-arkx.pdf" target="_blank">
       <img src="https://img.shields.io/badge/ARKX_AI_Red_Team-Expert_Rank_%23383_(1050_Pts)-00E5FF?style=for-the-badge&logo=hackthebox&logoColor=black" alt="ARKX AI Red-Team" />
@@ -242,9 +242,9 @@ Results-driven **Software Developer, Mobile Engineer & AI Red-Teamer** with prod
       <td><a href="https://github.com/AmarVerma99/Amar_portfolio/blob/main/certificates/prompt-engineering-github-copilot.pdf" target="_blank"><b>📄 View Verified PDF 🔗</b></a></td>
     </tr>
     <tr>
-      <td><b>Web Development (MERN Stack)</b></td>
-      <td>E&ICT Academy, IIT Kanpur</td>
-      <td><b>Completed Training</b></td>
+      <td><b>Full Stack Web Development (MERN Stack)</b></td>
+      <td>E&ICT Academy, IIT Kanpur (MeitY Initiative)</td>
+      <td><a href="https://github.com/AmarVerma99/Amar_portfolio/blob/main/certificates/web-development-iit-kanpur.pdf" target="_blank"><b>📄 View Verified PDF 🔗</b></a></td>
     </tr>
     <tr>
       <td><b>C / C++ Programming & Core DSA</b></td>
