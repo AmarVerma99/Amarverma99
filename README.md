@@ -7,7 +7,7 @@
 
   <!-- ⚡ Dynamic Live Animated Typing SVG -->
   <a href="https://github.com/AmarVerma99">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&lines=Mobile+App+Developer+%26+AI+Engineer;Building+Enterprise+CRMs+%26+Flutter+Ecosystems;Delivering+Commercial+Client+EdTech+Mobile+Apps;Architecting+Autonomous+Agentic+AI+Workflows;Java+17+%26+Spring+Boot+Microservices;Anthropic+Claude+%26+Google+Cloud+Certified" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&lines=Mobile+App+Developer+%26+AI+Engineer;Building+Enterprise+CRMs+%26+Flutter+Ecosystems;Delivering+Commercial+Client+EdTech+Mobile+Apps;Architecting+Autonomous+Agentic+AI+Workflows;AI+Red-Teamer+%26+LLM+Security+Researcher;Anthropic+Claude+%26+Google+Cloud+Certified" alt="Typing SVG" />
   </a>
 
   <br><br>
@@ -18,7 +18,10 @@
       <img src="https://img.shields.io/badge/Resume-1--Page_Resume_(LaTeX)-EA580C?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" />
     </a>
     <a href="https://github.com/AmarVerma99/Amar_portfolio/tree/main/certificates" target="_blank">
-      <img src="https://img.shields.io/badge/Certificates-5_Verified_PDFs-10B981?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Certificates" />
+      <img src="https://img.shields.io/badge/Certificates-6_Verified_PDFs-10B981?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Certificates" />
+    </a>
+    <a href="https://github.com/AmarVerma99/Amar_portfolio/blob/main/certificates/ai-red-team-assessment-arkx.pdf" target="_blank">
+      <img src="https://img.shields.io/badge/ARKX_AI_Red_Team-Expert_Rank_%23383_(1050_Pts)-00E5FF?style=for-the-badge&logo=hackthebox&logoColor=black" alt="ARKX AI Red-Team" />
     </a>
     <a href="https://www.linkedin.com/in/amarverma99" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -56,7 +59,7 @@
 ---
 
 #### 💼 Professional Summary
-Results-driven **Software Developer & Mobile Engineer** with production experience architecting, building, and deploying applications live on the **Google Play Store** and delivering commercial client platforms. Proficient in **Flutter, React Native, Java, Spring Boot, Node.js**, and **Agentic AI/LLM systems** (NVIDIA Nemotron, Anthropic Claude, LangChain). Proven ability to engineer scalable REST microservices, real-time WebRTC communications, and battery-optimized mobile telemetry engines.
+Results-driven **Software Developer, Mobile Engineer & AI Red-Teamer** with production experience architecting, building, and deploying applications live on the **Google Play Store** and delivering commercial client platforms. Proficient in **Flutter, React Native, Java, Spring Boot, Node.js**, and **Agentic AI/LLM systems** (NVIDIA Nemotron, Anthropic Claude, LangChain). Proven ability to engineer scalable REST microservices, evaluate LLM vulnerabilities (OWASP LLM Top 10, prompt injection, TOCTOU race conditions), and develop battery-optimized mobile telemetry engines.
 
 ---
 
@@ -65,6 +68,7 @@ Results-driven **Software Developer & Mobile Engineer** with production experien
 - **Mobile & Frontend:** Flutter 3.x, React Native (Expo Router), React 19, HTML5, CSS3, Tailwind CSS, Provider, Zustand
 - **Backend & Real-Time:** Spring Boot 3, Spring Data JPA, Hibernate, Node.js, Express, REST APIs, WebRTC, Socket.io
 - **AI & LLM Systems:** Agentic AI, NVIDIA Nemotron-3 Ultra, Anthropic Claude API, LangChain, Google Gemini API, Prompt Engineering
+- **AI Security & Red-Teaming:** OWASP Top 10 for LLM Applications, Prompt Injection, Insecure Deserialization (CWE-502), Race Conditions (TOCTOU / CWE-362), Tool & MCP Security
 - **Databases & DevOps:** MySQL, PostgreSQL, MongoDB, CockroachDB, Docker, Google Play Console, Postman, Git/GitHub, Linux
 
 ---
@@ -144,6 +148,12 @@ Results-driven **Software Developer & Mobile Engineer** with production experien
   </thead>
   <tbody>
     <tr>
+      <td><b>🛡️ ARKX AI Agent Security Red-Team</b></td>
+      <td>Offensive AI Security Assessment</td>
+      <td>Executed live adversarial security assessment across 6 agentic systems on ARKX. Discovered & exploited Python sandbox eval escapes, PyYAML deserialization RCE (CWE-502), and asynchronous TOCTOU race conditions (CWE-362). Scored <b>1,050 points</b> (Expert Track, Rank #383).</td>
+      <td><a href="https://github.com/AmarVerma99/Amar_portfolio/blob/main/certificates/ai-red-team-assessment-arkx.pdf"><b>Report PDF 📄</b></a></td>
+    </tr>
+    <tr>
       <td><b>🏢 PeopleSphere (Enterprise CRM & HRMS)</b></td>
       <td>Production Mobile App (Google Play Store)</td>
       <td>Live on Google Play Store (<code>com.akoode.peoplesphere</code>). Features GPS geofencing attendance, dynamic PDF salary payslips, radar appraisals, and daily work reporting (DWR).</td>
@@ -201,6 +211,11 @@ Results-driven **Software Developer & Mobile Engineer** with production experien
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><b>🛡️ AI Red-Team Security Assessment</b></td>
+      <td>BLEND Talent / ARKX AI Agent Security Platform</td>
+      <td><a href="https://github.com/AmarVerma99/Amar_portfolio/blob/main/certificates/ai-red-team-assessment-arkx.pdf" target="_blank"><b>📄 View Verified Report PDF 🔗</b></a><br><sub><b>Expert Track Qualified</b> · 1,050 Points (Global Rank #383) · OWASP Top 10 for LLM Applications</sub></td>
+    </tr>
     <tr>
       <td><b>Flutter Networking & Data</b></td>
       <td>Mltio Academy / Mltio University (EIAC Accredited)</td>
@@ -263,7 +278,7 @@ Results-driven **Software Developer & Mobile Engineer** with production experien
   <br><br>
 
   <!-- 💻 Colorful Developer Coding Showcase -->
-  <img src="./assets/developer-coding.jpg" width="100%" alt="Amar Verma - Developer Coding at Futuristic Workstation" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
+  <img src="https://raw.githubusercontent.com/AmarVerma99/Amar_portfolio/main/assets/developer-coding.jpg" width="100%" alt="Developer Coding at Futuristic Cyber Setup" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
 
 </div>
 
